@@ -1,11 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammed Muhsin M</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beautiful Test Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #2563eb);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 32px;
+            width: min(100%, 600px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 2rem;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #e2e8f0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        button {
+            border: none;
+            padding: 12px 18px;
+            border-radius: 999px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .primary {
+            background: #38bdf8;
+            color: #082f49;
+        }
+
+        .secondary {
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+        .bar {
+            margin-top: 20px;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .bar > span {
+            display: block;
+            height: 100%;
+            width: 75%;
+            background: linear-gradient(90deg, #34d399, #38bdf8);
+            border-radius: inherit;
+        }
+    </style>
 </head>
 <body>
-    
+    <div class="card">
+        <h1>Beautiful HTML Test Page</h1>
+        <p>This is a simple and stylish starter page for testing your HTML, CSS, or previewing your code nicely.</p>
+
+        <div class="buttons">
+            <button class="primary">Try Me</button>
+            <button class="secondary">Learn More</button>
+        </div>
+
+        <div class="bar">
+            <span></span>
+        </div>
+    </div>
 </body>
 </html>
